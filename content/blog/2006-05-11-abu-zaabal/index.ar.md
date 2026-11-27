@@ -29,4 +29,4 @@ full_width = true
 برضه ربنا يستر!  
   
 \------------  
-و في الختام أهدي أغنية "زعبولة القلة" لكل "مواتن شغيف" (Good Citizen) على رأي [أحمد قطب ](http://alqotb.blogspot.com/)في موضوع [اسمك ايه على الماسينجر](http://www.20at.com/article.php?sid=956)!
+و في الختام أهدي أغنية "زعبولة القلة" لكل "مواتن شغيف" (Good Citizen) على رأي [أحمد قطب ](http://alqotb.blogspot.com/)في موضوع [اسمك ايه على الماسينجر](https://el20at.com/articles/a956/)!
