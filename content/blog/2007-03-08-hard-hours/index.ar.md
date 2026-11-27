@@ -7,7 +7,6 @@ tags = ["حكايتي مع الزمان", "نعناع الجنينة"]
 
 [extra]
 comments = true
-toc = true
 tufte = true
 +++
 

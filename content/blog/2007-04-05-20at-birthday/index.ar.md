@@ -12,7 +12,7 @@ full_width = true
 
 {{ <image src="20atBirthDay.jpg" size="full" /> }}  
 
-[عشرينات](http://www.20at.com/newArticle.php?sid=6967)  حبي الكبير  
+[عشرينات][1]  حبي الكبير  
 
 اليوم أتمم ثلاث سنوات  
 كل سنة وأنت طيب يا حبيبي  
@@ -28,3 +28,5 @@ full_width = true
 كل سنة وأنت طيب  
   
 واستنوا شوية حكايات من جو عشرينات
+
+[1]: https://el20at.com/articles/20at-7ayatna-3546/
