@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Mosab Ibrahim - woodworking</title>
+      <link>https://mosab.co.uk</link>
+      <description>I tell the machine stories about the world!</description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://mosab.co.uk/tags/woodworking/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Wed, 13 Mar 2024 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Bike Shed Sketches</title>
+          <pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://mosab.co.uk/blog/bike-shed/</link>
+          <guid>https://mosab.co.uk/blog/bike-shed/</guid>
+          <description xml:base="https://mosab.co.uk/blog/bike-shed/">&lt;p&gt;Here is a random sketch of a bike shed I am building!&lt;/p&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;bike-shed-sketch-1.jpg&quot; alt=&quot;Bike Shed Hand Drawn Sketch.&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;bike-shed-sketch-2.jpg&quot; alt=&quot;Bike Shed Hand Drawn Sketch.&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+  &lt;figcaption class=&quot;s-image__caption&quot; dir=&quot;ltr&quot;&gt;Bike Shed Hand Drawn Sketch.&lt;/figcaption&gt;
+&lt;/figure&gt;
+</description>
+      </item>
+      <item>
+          <title>My First Ever Woodworking Project: The Moravian Workbench</title>
+          <pubDate>Sun, 16 Apr 2023 00:00:00 +0000</pubDate>
+          <author>Unknown</author>
+          <link>https://mosab.co.uk/blog/moravian-workbench/</link>
+          <guid>https://mosab.co.uk/blog/moravian-workbench/</guid>
+          <description xml:base="https://mosab.co.uk/blog/moravian-workbench/">&lt;p&gt;For my first ever woodworking project I wanted to make a bench. A bench is an
+essential tool for a woodworker, and it is also an amazing project to learn
+from. After a LOT of time spent researching the type of bench I wanted to make,
+the Moravian Workbench was my favourite, so I went with it!&lt;/p&gt;
+&lt;p&gt;Started the project with a hand drawn sketch for the bench:&lt;/p&gt;
+&lt;figure class=&quot;s-image s-image--2xl s-image--center&quot;&gt;
+  &lt;img src=&quot;moravian-workbench-design.png&quot; alt=&quot;Moravian Workbench Design&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img&quot;&gt;
+  &lt;figcaption class=&quot;s-image__caption&quot; dir=&quot;ltr&quot;&gt;Moravian Workbench Design&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&quot;about-the-moravian-workbench&quot;&gt;About The Moravian Workbench&lt;/h2&gt;
+&lt;p&gt;A Moravian workbench is a heavy, stable hand-tool woodworking bench that breaks
+down into flat pieces in about a minute for easy transport or storage.
+Originating from an 18th-century design (circa 1800) preserved in Old Salem,
+North Carolina, it became widely popular in modern woodworking thanks to
+woodworker Will Myers and Christopher Schwarz.&lt;/p&gt;
+&lt;p&gt;I loved the design when I first came across it, but what really hooked me, and
+sold me on picking this up was this amazing video by Will Myers, in which he
+assembled the a completely disassembled workbench in &lt;em&gt;&lt;strong&gt;58 seconds&lt;/strong&gt;&lt;/em&gt;!&lt;/p&gt;
+&lt;div class=&quot;zt-embed zt-embed--video&quot;&gt;
+  &lt;iframe src=&quot;https://www.youtube-nocookie.com/embed/9vKPpp5_bbE&quot;
+    title=&quot;YouTube video&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot;
+    allow=&quot;accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;h2 id=&quot;my-build&quot;&gt;My Build&lt;/h2&gt;
+&lt;p&gt;I build this workbench using only hand tools, with one exception: the bench dog
+holes you see on the top of the bench.&lt;/p&gt;
+&lt;p&gt;I also opted in for using a ready made sturdy metal vice (the blue vide in the
+pictures below) instead of the wooden vice in the original design, mainly for
+convenience and to have a working build as soon as possible, which allows me to
+work on other porjects and builds sooner.&lt;/p&gt;
+&lt;p&gt;Here is how the project turned out:&lt;/p&gt;
+&lt;figure class=&quot;s-image s-image--2xl s-image--center&quot;&gt;
+  &lt;img src=&quot;moravian-workbench.png&quot; alt=&quot;My Moravian Workbench Build&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img&quot;&gt;
+  &lt;figcaption class=&quot;s-image__caption&quot; dir=&quot;ltr&quot;&gt;My Moravian Workbench Build&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;There is a room for improvement, but I am pretty glad with the output. Not too
+bad for a first timer.&lt;/p&gt;
+&lt;h2 id=&quot;behind-the-scenes&quot;&gt;Behind the Scenes&lt;/h2&gt;
+&lt;p&gt;And here are some pictures while working on this project:&lt;/p&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-1.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-2.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-3.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-4.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-5.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-6.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-7.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-8.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-9.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-10.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-11.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-12.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-13.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-14.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-15.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+&lt;figure class=&quot;s-image s-image--full s-image--center&quot;&gt;
+  &lt;div class=&quot;s-image__row&quot;&gt;
+    &lt;img src=&quot;moravian-16.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-17.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+    &lt;img src=&quot;moravian-18.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; class=&quot;s-image__img s-image__img--crop&quot;&gt;
+  &lt;/div&gt;
+&lt;/figure&gt;
+</description>
+      </item>
+    </channel>
+</rss>
