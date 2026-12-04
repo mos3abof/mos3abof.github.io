@@ -1,7 +1,7 @@
 +++
 title = "My First Ever Woodworking Project: The Moravian Workbench"
 date = "2023-04-16T00:00:00Z"
-description = "A centuries old design that can be knocked down and reassembled in a few minutes, making it easy to move and travel with"
+description = "Every woodworker needs a bench to hold wood securely while they saw, plane, chisel, sand, or assemble projects. This is my build."
 
 [taxonomies]
 tags=["woodworking"]
@@ -45,7 +45,7 @@ work on other porjects and builds sooner.
 
 Here is how the project turned out:
 
-{{ <image src="moravian-workbench.png" text="Moravian Workbench Design" size="2xl" /> }}
+{{ <image src="moravian-workbench.png" text="My Moravian Workbench Build" size="2xl" /> }}
 
 There is a room for improvement, but I am pretty glad with the output. Not too
 bad for a first timer.
