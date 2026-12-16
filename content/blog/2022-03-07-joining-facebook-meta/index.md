@@ -6,7 +6,7 @@ date = "2022-03-07T00:00:00Z"
 tags=["career"]
 
 [extra]
-full_width = true
+full_width = false
 +++
 
 {{ <image src="meta-logo.png" alt="Meta Logo" size="2xl" /> }}

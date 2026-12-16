@@ -7,7 +7,7 @@ description = "Every woodworker needs a bench to hold wood securely while they s
 tags=["woodworking"]
 
 [extra]
-full_width = true
+toc = true
 +++
 
 For my first ever woodworking project I wanted to make a bench. A bench is an

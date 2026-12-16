@@ -10,7 +10,8 @@ full_width = true
 
 {{ <image src="topstone.png" size="2xl" /> }}
 
-يمكنكم مطالعة ملخص [الرحلة المئوية الأولى](/blog/first-metric-century/) التي قمت بها (١١٩ كم).
+يمكنكم مطالعة ملخص [الرحلة المئوية الأولى](/blog/first-metric-century/) التي قمت بها (١١٩ كم)، وكذلك
+[العتاد الذي أستخدمه](@/hobbies/cycling/gear/index.ar.md).
 
 يمكنكم أيضا التواصل على منصات التواصل الخاصة بالرياضة مثل [Garmin](https://connect.garmin.com/modern/profile/18583322-eb7e-4f3f-8179-705ed2de5438)،[Komoot](https://www.komoot.com/user/1565437931381)، أو [Strava](https://www.strava.com/athletes/60680051).
 

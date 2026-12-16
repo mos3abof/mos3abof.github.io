@@ -1,0 +1,51 @@
+{#-
+  gear: cards, each with a photo, of one list of the page's gear, from its
+  front matter, in their order.
+
+  Usage, in the page:
+    [[extra.gear.bikes]]
+    name = "Trek Marlin 8 Gen 3"
+    image = "marlin.jpg"         # optional: beside the page; without one, a
+                                 # placeholder
+    cover = true                 # optional: the photo fills its frame, rather
+                                 # than being shown whole on white
+    url = "https://…"            # optional: the name links to it
+    note = "A line more."        # optional
+    first_use = "Dec 28, 2022"   # optional, with the two below: as they read
+    activities = "21"
+    distance = "170.5 km"
+
+    {{ <gear list="bikes" /> }}
+
+  The labels are in config.toml ([extra.i18n]). Styled in css/components.css.
+-#}
+{%- component gear(list: string, @page: map = {}, @config: map, @lang: string) -%}
+{%- set t = config.extra.i18n | get(key=lang, default=config.extra.i18n.en) -%}
+{%- set items = page.extra.gear | get(key=list, default=[]) -%}
+{%- if items | length > 0 -%}
+<ul class="al-grid s-gear" role="list">
+  {%- for item in items %}
+  <li class="al-card s-gear__card">
+    {%- if item.image is defined %}
+    <div class="s-gear__photo{% if item.cover is defined and item.cover %} s-gear__photo--cover{% endif %}"><img src="{{ item.image }}" alt="{{ item.name | escape }}" loading="lazy" decoding="async"></div>
+    {%- else %}
+    <div class="s-gear__photo s-gear__photo--none">{{ t.gear_no_photo }}</div>
+    {%- endif %}
+    <div class="s-gear__text">
+      <p class="s-gear__name">{% if item.url is defined %}<a href="{{ item.url | safe }}" target="_blank" rel="noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</p>
+      {%- if item.note is defined %}
+      <p class="s-gear__note">{{ item.note }}</p>
+      {%- endif %}
+    </div>
+    {%- if item.distance is defined %}
+    <dl class="s-gear__stats">
+      <div><dt>{{ t.gear_distance }}</dt><dd>{{ item.distance }}</dd></div>
+      <div><dt>{{ t.gear_activities }}</dt><dd>{{ item.activities }}</dd></div>
+      <div><dt>{{ t.gear_first_use }}</dt><dd>{{ item.first_use }}</dd></div>
+    </dl>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- endif -%}
+{%- endcomponent gear -%}

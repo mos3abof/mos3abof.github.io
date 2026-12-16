@@ -11,7 +11,8 @@ new bike, the [Cannondale Topstone 2][1] below.
 
 {{ <image src="topstone.png" size="2xl" /> }}
 
-Check out my [first metric century ride](/blog/first-metric-century/)!
+Check out my [first metric century ride](/blog/first-metric-century/), and the
+[gear I ride with](@/hobbies/cycling/gear/index.md)!
 
 Also, let's connect on
 

@@ -3,7 +3,7 @@ title = "Heading For The Dark Ages!"
 date = "2014-08-18T04:00:00Z"
 
 [extra]
-full_width = true
+full_width = false
 +++
 
 {% <quote> %}
@@ -14,38 +14,37 @@ In Egypt we are having an electricity crisis. It started in Mubrak's presidency,
 the dude ousted by the great Jan 2011 Revolution. After his removal, the crises
 started to deepen.
 
-Morsi came to office as the president in the elections right after the
-revolution, and in his rule the crisis took an even worse turn. It became normal
-that electricity cuts off once a day for an hour. That was one of the main
-reasons people revolted against Morsi, and the military seized the opportunity
-and removed him from office and put the supreme court's president in his place
-for a year. Power outages were slightly improved right after ousting Morsi, but
-then it gradually was becoming worse and worse.
+President Morsy came to office as the president in the elections right after
+the revolution, and in his rule the crisis took an even worse turn. It became
+normal that electricity cuts off once a day for an hour. That was one of the
+main reasons people revolted against Morsi, and the military seized the
+opportunity and removed him from office and put the supreme court's president
+in his place for a year. Power outages were slightly improved right after
+ousting Morsi, but then it gradually was becoming worse and worse.
 
 Marshall Sisi won the next presidential elections, he is the current president
 of Egypt and now we are having 5 or more power outages a day!!! This dude is a
 bloody savage and a mass murderer and if there was any justice in the world he
 would be considered a war criminal, but that's a story for another time!
 
-Anyway, things were getting a lot worse without any government official having a
-shred of decency to come up and talk to the people about it. Not an apolgy, or a
-bit of information of how bad and/or how long will this go on. Not a statement
-on whatever measures the government put in place to solve this. Not a thing!!
+Anyway, things were getting a lot worse without any government official having
+a shred of decency to come up and talk to the people about it. Not an apolgy,
+or a bit of information of how bad and/or how long will this go on. Not a
+statement on whatever measures the government put in place to solve this. Not a
+thing!!
 
-Then I saw [this post](http://eg.okfn.org/2014/08/egyptera_current_load/) by my
-fried [Tarek Amr](http://tarekamr.appspot.com/). He wrote that the Egyptian
-Electric Utility and Consumer Protection Regulatory Agency (EGYPTERA) has
-released an online meter to show the current load status on the Egyptian power
-grid. He said that the meter did not provide any way to be processed
+Then I saw [this post][1] by my fried [Tarek Amr][2]. He wrote that the
+Egyptian Electric Utility and Consumer Protection Regulatory Agency (EGYPTERA)
+has released an online meter to show the current load status on the Egyptian
+power grid. He said that the meter did not provide any way to be processed
 programmatically, like an API, and he invited his fellow programmers to try and
 do so.
 
 {{ <image src="Screen-Shot-2014-08-06-at-19.59.15-222x300.png" text="EGYPTERA Load Meter" /> }}
 
-I liked the idea very much, and worked on a [web
-application](http://www.gridstatusnow.com/) that parses the meter data and
-provides it as an [API](http://www.gridstatusnow.com/status) for other
-programmers to use, and open sourced [the code](https://github.com/mos3abof/power-grid-status).
+I liked the idea very much, and worked on a [web application][3] that parses
+the meter data and provides it as an [API][4] for other programmers to use, and
+open sourced [the code][5].
 
 Unfortunately, EGYPTERA's load meter only shows if the power is in the "Safe
 Zone", "Warning Zone" or "Danger Zone". It also shows the load distribution
@@ -70,18 +69,31 @@ Load level has a value of three :
 2. Warning (represented in yellow)
 3. Normal (represented in green)
 
-You can reach the load distribution graph [here](http://www.gridstatusnow.com/history).
+You can reach the load distribution graph [here][6].
 
-We were heading for the "Dark Ages" figuratively with all that blood spilled and
-corrupted governments, corrupted military, corrupted judicial system, corrupted
-police and corrupted media. **Now were are heading for the Dark Ages,
+We were heading for the "Dark Ages" figuratively with all that blood spilled
+and corrupted governments, corrupted military, corrupted judicial system,
+corrupted police and corrupted media. **Now were are heading for the Dark Ages,
 LITERALLY!!**
 
-Update 1: The application has been featured on a TV show on Alnahar Alyoum
-channel. Ironically the name of the channel means "The Day Light Daily" while we
-are in a power crisis. Here is the [video link](https://www.youtube.com/watch?v=o2amh54k3eQ). I have been called by the
-program on phone from minute 17 to minute 27.
+## Update 1
 
-Update 2: The application now has been moved to its own domain name
+The application has been featured on a TV show on Alnahar Alyoum channel.
+Ironically the name of the channel means "The Day Light Daily" while we are in
+a power crisis. Here is the [video link][7]. I have been called by the program
+on phone from minute 17 to minute 27.
+
+## Update 2
+
+The application now has been moved to its own domain name
 (www.gridstatusnow.com) and has been undergoing some UI enhancements for a
 better user experience.
+
+
+[1]: http://eg.okfn.org/2014/08/egyptera_current_load/
+[2]: http://tarekamr.appspot.com/
+[3]: http://www.gridstatusnow.com/
+[4]: http://www.gridstatusnow.com/status
+[5]: https://github.com/mos3abof/power-grid-status
+[6]: http://www.gridstatusnow.com/history
+[7]: https://www.youtube.com/watch?v=o2amh54k3eQ

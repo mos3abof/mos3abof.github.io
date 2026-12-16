@@ -51,4 +51,6 @@ full_width = true
 
 مصر فخ وامتحان كبير فشخ مش وطن  
 
-نُشِرَت أولا على [فيسبوك](https://www.facebook.com/mos3abof/posts/10152031441041047).
+نُشِرَت أولا على [فيسبوك][1].
+
+[1]: https://www.facebook.com/mos3abof/posts/10152031441041047
