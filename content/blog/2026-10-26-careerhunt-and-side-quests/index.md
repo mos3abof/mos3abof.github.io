@@ -7,7 +7,6 @@ description = "A collection of stories of why and how I built an open source job
 tags = ["careerhunt", "career", "self-hosting", "open-source", "arabesque", "side-quests"]
 
 [extra]
-toc = true
 tufte = true
 +++
 
@@ -79,9 +78,7 @@ And, of course, the geometric patterns. The eight-pointed star tile is the
 mark, and the patterns you see on the background of every Arabesque page are
 drawn from it.
 
-It is open source, and you can browse it at [design.arabesquelabs.com][2], or
-read the source on [GitHub][3]. Fair warning though: it is still experimental,
-and things will move around until it reaches 1.0.
+It is open source, so you can browse its website, or examine its source code[^3].
 
 ## Side Quest #2: A Rebrand
 
@@ -152,7 +149,7 @@ You can get it from the [Chrome Web Store][9] or [Firefox Add-ons][10].
 
 And finally, the one that hits close to home, literally. This very website got
 a new theme: [Arabesque for Zola][11]. If things look different around here,
-that is why!
+that is why! [^4]
 
 {{ <image src="zola-theme-light.png" alt="The Arabesque for Zola demo site in the light theme" text="Arabesque for Zola, in light." size="2xl" /> }}
 
@@ -256,7 +253,10 @@ I truly hope CareerHunt makes someone's job hunt a little less chaotic.
 [^1]: If you happen to be hiring for an interesting role, well, you know where
     to find [my resume][16]. 😉
 [^2]: Check "Thirteen Oclock and Other Stories" [page on the open library][18].
-
+[^3]: Here is the [website][2], and the [github repo][4]. Fair warning though:
+    it is still experimental, and things will move around until it reaches 1.0.
+[^4]: The theme got published on the official Zola theme gallery after this
+    post was written. [Check it out][19].
 
 <!-- link references -->
 [1]: @/projects/arabesque-design-system/index.md
@@ -277,6 +277,6 @@ I truly hope CareerHunt makes someone's job hunt a little less chaotic.
 [16]: @/resume.md
 [17]: https://careerhunt.app/features/
 [18]: https://www.goodreads.com/en/book/show/48032.Thirteen_O_Clock_and_Other_Stories
-
+[19]: https://www.getzola.org/themes/arabesque/
 
 

@@ -1,0 +1,29 @@
+{%- extends "base.html" -%}
+
+{#- The hobbies: one list, by title, of the section's pages and subsections,
+    so a hobby with pages of its own (a section, such as cycling) is listed
+    as the others are, rather than as a card above them. -#}
+
+{%- block main %}
+<div class="al-page zt-main">
+  {%- set ancestors = section.ancestors %}
+  {%- include "partials/breadcrumbs.html" %}
+  <header class="al-page-head zt-head">
+    <h1>{{ section.title }}</h1>
+    {%- if section.description %}
+    <p class="al-page-head__lede">{{ section.description }}</p>
+    {%- endif %}
+  </header>
+  {%- if section.content %}
+  <div class="al-prose zt-prose">{{ section.content | safe }}</div>
+  {%- endif %}
+  {%- set_global pages = section.pages %}
+  {%- for path in section.subsections %}
+  {%- set sub = get_section(path=path, metadata_only=true) %}
+  {%- set_global pages = [...pages, sub] %}
+  {%- endfor %}
+  {%- set pages = pages | sort(attribute="title") %}
+  {%- set dated = false %}
+  {%- include "partials/page_list.html" %}
+</div>
+{%- endblock main %}

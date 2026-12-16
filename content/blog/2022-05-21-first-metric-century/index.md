@@ -5,27 +5,40 @@ date = "2022-05-21T23:00:00Z"
 tags=["cycling"]
 
 [extra]
-full_width = true
+tufte = true
 +++
 
 {{ <image src="audax-brevet.png" text="Audax Tour De Ricky" size="full" /> }}
+
+## TL;DR
 
 Today I finished my first _**metric century**_ (a ride that is 100km or more)!
 Was riding in _**Tour De Ricky**_ audax, and it was a challenging route for me.
 Took me 7 hours and 22 minutes of riding (10 hours if you include the cafe and
 rest stops) but I did it!
 
-## Stats
+## Stats from the Ride
 
-Here are the basic stats from the ride:
+The following table shows key stats[^1].
 
-**Distance:** 120.8 km
+| Stat                 | Value       |
+| -------------------- | ----------- |
+| **Distance**         | 119.82 km   |
+| **Elevation Gain**   | 1134 m      |
+| **Total Ascent**     | 1134 m      |
+| **Avg Speed**        | 11.8 km/h   |
+| **Max Speed**        | 49.2 km/h   |
+| **Avg Moving Speed** | 49.2 km/h   |
+| **Avg Power**        | 73 w        |
+| **Max Power**        | 950 w       |
+| **Avg Heart Rate**   | 136 bpm     |
+| **Max Heart Rate**   | 175 bpm     |
+| **Moving Time**      | 7:14:31     |
+| **Elapsed Time**     | 10:01:47    |
 
-**Elevation Gain:** 1134 m
+## Ride on the Map
 
-**Time:** 7h 22m
-
-And here is the ride on a map:
+And here is what it looks like on a map:
 
 {{ <image src="metric-century-strava.jpg" text="Metric Century Stats" size="2xl" /> }}
 
@@ -89,6 +102,11 @@ on them later):
 
 {{ <image src="metric-century-finish-line.jpg" text="At the finish line" size="2xl" /> }}
 
-Here is a video about the ride:
+I compiled a video for the ride from the footage I made.
 
 {{ <youtube id="uhsU0AqyNgM" /> }}
+
+[^1]: These stats were captured by my Garmin equipement, which you can [find out
+    more about in here][1].
+
+[1]: @/hobbies/cycling/gear/index.md

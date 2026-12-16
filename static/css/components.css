@@ -282,3 +282,23 @@
 .tf-note__toggle, .tf-note--margin .tf-note__ref { display: none; }
 .tf-note__text { display: block; margin-block: var(--al-space-2); padding-inline-start: var(--al-space-3); border-inline-start: 2px solid var(--al-color-line); font-size: var(--al-text-sm); color: var(--al-color-text-muted); }
 .tf-newthought { font-variant: small-caps; letter-spacing: 0.04em; }
+
+/* ---- gear (components/gear.html) ---------------------------------------------------------------- */
+
+/* Cards of a fixed share of the row, so a list of one isn't as wide as the page. */
+.al-prose .s-gear { --al-grid-min: 15rem; grid-template-columns: repeat(auto-fill, minmax(min(var(--al-grid-min), 100%), 1fr)); margin-block: var(--al-space-6); padding: 0; list-style: none; }
+.al-prose .s-gear > li { margin: 0; padding: 0; gap: 0; overflow: hidden; }
+/* White in the dark theme too: the products' photos have a white ground. */
+.s-gear__photo { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; aspect-ratio: 4 / 3; min-block-size: 0; flex: none; padding: var(--al-space-4); background: #fff; border-block-end: var(--al-border-hairline) solid var(--al-color-line); }
+.al-prose .s-gear__photo img { inline-size: 100%; block-size: 100%; min-block-size: 0; margin: 0; object-fit: contain; border-radius: 0; }
+.s-gear__photo--cover { padding: 0; overflow: hidden; }
+.al-prose .s-gear__photo--cover img { object-fit: cover; }
+.s-gear__photo--none { background: var(--al-color-accent-wash); color: var(--al-color-text-muted); font-family: var(--al-font-sans); font-size: var(--al-text-sm); }
+.al-prose .s-gear__text { margin: 0; padding: var(--al-space-4); }
+.al-prose .s-gear__text p { margin: 0; font-family: var(--al-font-sans); line-height: var(--al-leading-ui); }
+.al-prose .s-gear__name { font-size: var(--al-text-base); font-weight: var(--al-weight-medium); }
+.al-prose .s-gear__text .s-gear__note { margin-block-start: var(--al-space-1); font-size: var(--al-text-sm); color: var(--al-color-text-muted); }
+.al-prose .s-gear__stats { margin: auto 0 0; padding: 0 var(--al-space-4) var(--al-space-4); font-family: var(--al-font-sans); font-size: var(--al-text-sm); line-height: var(--al-leading-ui); }
+.s-gear__stats > div { display: flex; justify-content: space-between; gap: var(--al-space-3); padding-block: var(--al-space-1); border-block-start: var(--al-border-hairline) solid var(--al-color-line); }
+.al-prose .s-gear__stats :is(dt, dd) { margin: 0; padding: 0; font-weight: var(--al-weight-regular); }
+.al-prose .s-gear__stats dt { color: var(--al-color-text-muted); }

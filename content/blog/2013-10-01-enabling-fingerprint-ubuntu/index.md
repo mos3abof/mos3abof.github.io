@@ -7,11 +7,10 @@ draft = true
 full_width = true
 +++
 
-The company I work for (a cool company called [Yubb
-Software](http://www.yubb-software.com)) has provided me with a [Lenovo Thinkpad
-E430](http://shop.lenovo.com/us/en/laptops/thinkpad/edge-series/e430/index.html)
-laptop to work on. The laptop has a fingerprint reader, which I was always
-looking to try for fun but never had one on my personal laptop.
+The company I work for (a cool company called [Yubb Software][1]) has provided
+me with a [Lenovo Thinkpad E430][2]) laptop to work on. The laptop has a
+fingerprint reader, which I was always looking to try for fun but never had one
+on my personal laptop.
 
 I have Ubuntu 13.04 installed on it, so after a very simple google search, I
 fired up my terminal by hitting `ctrl+alt+t` and followed these steps:
@@ -38,6 +37,9 @@ sudo apt-get install libbsapi policykit-1-fingerprint-gui fingerprint-gui
 
 - Launch the Fingerprint GUI and follow the steps.
 
-Further information can be found on [this
-page](https://launchpad.net/~fingerprint/+archive/fingerprint-gui) created by
-the Official Fingerprint Reader Integration Team.
+Further information can be found on [this page][3] created by the Official
+Fingerprint Reader Integration Team.
+
+[1]: http://www.yubb-software.com
+[2]: http://shop.lenovo.com/us/en/laptops/thinkpad/edge-series/e430/index.html
+[3]: https://launchpad.net/~fingerprint/+archive/fingerprint-gui
