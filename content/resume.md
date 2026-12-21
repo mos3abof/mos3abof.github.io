@@ -1,8 +1,16 @@
 +++
 title = "Resume"
 template = "resume.html"
+description = "Mosab Ibrahim: Software & Systems Engineer with two decades of experience in infrastructure, SRE and production systems at scale. Experience, open source work, talks and skills."
 
 [extra]
+# Social cards (see templates/partials/head.html): a headshot, not the
+# site-wide picture.
+og_title = "Mosab Ibrahim · Resume"
+og_type = "profile"
+image = "/images/mosab-headshot.jpg"
+image_alt = "Headshot of Mosab Ibrahim"
+twitter_card = "summary"
 tagline = "Software & Systems Engineer · Infra · SRE"
 
 [extra.labels]

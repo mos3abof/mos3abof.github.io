@@ -4,7 +4,12 @@
     for one change: a page with no description or extra.image of its own
     takes them for its description and its social cards from its text: the
     start of its first paragraph, and its first image (with that image's
-    alt); only then the site's ([extra.social], config.description). -#}
+    alt); only then the site's ([extra.social], config.description).
+
+    A page can also set, in its extra: og_title (the cards' title, when it
+    should differ from the page's), og_type ("profile" makes it a
+    schema.org ProfilePage about the site's author) and twitter_card
+    ("summary" for a square picture, such as a headshot). -#}
 {%- set description = config.description or "" -%}
 {#- The page's text, as the HTML it was rendered to (not yet minified). #}
 {%- set html = current.content | default(value="") if current is defined else "" -%}
@@ -21,6 +26,7 @@
 {%- endif -%}
 {%- set og_title = config.title -%}
 {%- if current is defined and current.title %}{% set og_title = current.title %}{% endif %}
+{%- if current is defined and current.extra.og_title %}{% set og_title = current.extra.og_title %}{% endif %}
   {%- if description %}
   <meta name="description" content="{{ description }}">
   {%- endif %}
@@ -78,12 +84,22 @@
   {%- endif %}
   {%- set is_home = current is defined and (current.path == "/" or current.path == "/" ~ lang ~ "/") %}
   {%- set is_post = page is defined and page.date %}
+  {%- set og_type = "article" if is_post else "website" %}
+  {%- if current is defined and current.extra.og_type %}{% set og_type = current.extra.og_type %}{% endif %}
+  {%- set is_profile = og_type == "profile" %}
   <meta property="og:site_name" content="{{ config.title }}">
   <meta property="og:title" content="{{ og_title }}">
   {%- if description %}
   <meta property="og:description" content="{{ description }}">
   {%- endif %}
-  <meta property="og:type" content="{% if is_post %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{{ og_type }}">
+  {%- if is_profile and config.extra.author %}
+  {%- set names = config.extra.author | split(pat=" ") %}
+  <meta property="profile:first_name" content="{{ names | first }}">
+  {%- if names | length > 1 %}
+  <meta property="profile:last_name" content="{{ names | last }}">
+  {%- endif %}
+  {%- endif %}
   <meta property="og:locale" content="{{ t.date_locale }}">
   {%- if current is defined %}
   {%- for tr in current.translations %}{% if tr.lang != lang %}
@@ -97,7 +113,7 @@
   <meta property="og:image:alt" content="{{ image_alt }}">
   <meta name="twitter:image:alt" content="{{ image_alt }}">
   {%- endif %}
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="{% if current is defined and current.extra.twitter_card %}{{ current.extra.twitter_card }}{% else %}summary_large_image{% endif %}">
   {%- else %}
   <meta name="twitter:card" content="summary">
   {%- endif %}
@@ -134,7 +150,7 @@
     "name": {{ config.title | json_encode | replace(from="<", to="\\u003c") | safe }},
     "url": {{ current.permalink | json_encode | safe }},
     {%- else %}
-    "@type": "{% if is_post %}BlogPosting{% elif page is defined %}WebPage{% else %}CollectionPage{% endif %}",
+    "@type": "{% if is_post %}BlogPosting{% elif is_profile %}ProfilePage{% elif page is defined %}WebPage{% else %}CollectionPage{% endif %}",
     {%- if is_post %}
     "headline": {{ og_title | json_encode | replace(from="<", to="\\u003c") | safe }},
     "datePublished": "{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%:z') }}",
@@ -161,6 +177,22 @@
     {%- endif %}
     {%- if image_url %}
     "image": {{ image_url | json_encode | safe }},
+    {%- endif %}
+    {%- if is_profile %}
+    "mainEntity": {
+      "@type": "Person",
+      "name": {{ site_author | json_encode | replace(from="<", to="\\u003c") | safe }},
+      {%- if image_url %}
+      "image": {{ image_url | json_encode | safe }},
+      {%- endif %}
+      {%- if current.extra.tagline %}
+      "description": {{ current.extra.tagline | json_encode | replace(from="<", to="\\u003c") | safe }},
+      {%- endif %}
+      "url": {{ home_url | json_encode | safe }}
+      {%- if same_as | length > 0 %},
+      "sameAs": {{ same_as | json_encode | safe }}
+      {%- endif %}
+    },
     {%- endif %}
     "inLanguage": "{{ lang }}",
     "publisher": {

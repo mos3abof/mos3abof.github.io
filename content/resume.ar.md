@@ -1,8 +1,15 @@
 +++
 title = "سيرتي الذاتية"
 template = "resume.html"
+description = "مصعب إبراهيم: مهندس برمجيات ونظم ذو خبرة تمتد عقدين في البنية التحتية وهندسة الاعتمادية والأنظمة الإنتاجية واسعة النطاق. الخبرة العملية والمشاريع مفتوحة المصدر واللقاءات العامة والمهارات."
 
 [extra]
+# بطاقات المشاركة (انظر templates/partials/head.html).
+og_title = "مصعب إبراهيم · السيرة الذاتية"
+og_type = "profile"
+image = "/images/mosab-headshot.jpg"
+image_alt = "صورة شخصية لمصعب إبراهيم"
+twitter_card = "summary"
 tagline = "مهندس برمجيات ونظم · بنية تحتية · هندسة الاعتمادية"
 
 [extra.labels]

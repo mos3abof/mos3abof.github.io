@@ -579,3 +579,6 @@ sympy-plots-for-*.tex/
 
 *.swp
 # End of https://www.gitignore.io/api/vim,python,pycharm,intellij,node
+
+# Obsidian vault settings
+.obsidian/
