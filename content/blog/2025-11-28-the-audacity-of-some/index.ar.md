@@ -7,6 +7,7 @@ description = "أي تشابه بين شخصيات هذا العمل وشخصي�
 tags = ["حارة السقايين", "شرم برم"]
 
 [extra]
+hide_from_home = true
 full_width = true
 +++
 

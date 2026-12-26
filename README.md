@@ -19,6 +19,12 @@ replaces it. Don't edit the copy: the site's `templates/` and `static/`
 override its files of the same name, and `styles/input.css` restyles it
 (`make compile-css` builds `static/css/style.css`).
 
+## Hiding a post from the home page
+
+A post with `hide_from_home = true` under `[extra]` is left out of the home
+page's latest posts. It's still published, and listed everywhere else: the blog,
+the archive, tags, search and feeds. Each language's file needs its own flag.
+
 ## Tufte-style pages
 
 A page or post with `tufte = true` under `[extra]` is laid out after [Tufte
