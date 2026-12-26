@@ -1,0 +1,226 @@
+<!doctype html><html dir=rtl lang=ar><head><meta charset=utf-8><meta content="width=device-width,initial-scale=1" name=viewport><title>قسم للتعليقات باستخدام Neon وCloudflare · مصـ( الخير )ـعب</title><meta content="كيف بنيت قسما للتعليقات لهذا الموقع الثابت، ونقلت إليه التعليقات القديمة من Blogger." name=description><link href=https://mosab.co.uk/ar/blog/comments-section-neon/ rel=canonical><link href=https://mosab.co.uk/ar/blog/comments-section-neon/ hreflang=ar rel=alternate><link href=https://mosab.co.uk/blog/comments-section-neon/ hreflang=en rel=alternate><meta content="Mosab Ibrahim" name=author><meta content="light dark" name=color-scheme><meta content=Zola name=generator><script>try { const t = localStorage.getItem("al-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script><link href=https://mosab.co.uk/images/favicon.ico rel=icon><link href=https://mosab.co.uk/arabesque/fonts/fonts.css rel=stylesheet><link href="https://mosab.co.uk/arabesque/arabesque.css?h=6c4b7f7c43f22735c9ef" rel=stylesheet><link href="https://mosab.co.uk/arabesque/theme/theme.css?h=59483343f992638cf7a6" rel=stylesheet><link href="https://mosab.co.uk/css/font-faces.css?h=0c563e3800020fea7dcc" rel=stylesheet><link href="https://mosab.co.uk/css/components.css?h=7eb85e26e5c341041aae" rel=stylesheet><link href="https://mosab.co.uk/css/overrides.css?h=a06e0faa795b3e8d5241" rel=stylesheet><link title="مصـ( الخير )ـعب" href=https://mosab.co.uk/ar/atom.xml rel=alternate type=application/atom+xml><meta content="مصـ( الخير )ـعب" property=og:site_name><meta content="قسم للتعليقات باستخدام Neon وCloudflare" property=og:title><meta content="كيف بنيت قسما للتعليقات لهذا الموقع الثابت، ونقلت إليه التعليقات القديمة من Blogger." property=og:description><meta content=article property=og:type><meta content=ar_EG property=og:locale><meta content=en_US property=og:locale:alternate><meta content=https://mosab.co.uk/ar/blog/comments-section-neon/ property=og:url><meta content=https://mosab.co.uk/images/mosab-cigar.png property=og:image><meta content="Mosab Ibrahim" property=og:image:alt><meta content="Mosab Ibrahim" name=twitter:image:alt><meta content=summary_large_image name=twitter:card><meta content=@mos3abof name=twitter:site><meta content=@mos3abof name=twitter:creator><meta content=@mos3abof@fosstodon.org name=fediverse:creator><meta content=2026-05-15T00:00:00+00:00 property=article:published_time><meta content=عبقرينو property=article:tag><script type=application/ld+json>
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "قسم للتعليقات باستخدام Neon وCloudflare",
+    "datePublished": "2026-05-15T00:00:00+00:00",
+    "keywords": ["عبقرينو"],
+    "author": [
+      {"@type": "Person", "name": "Mosab Ibrahim"}
+    ],
+    "url": "https://mosab.co.uk/ar/blog/comments-section-neon/",
+    "mainEntityOfPage": "https://mosab.co.uk/ar/blog/comments-section-neon/",
+    "isPartOf": {"@type": "WebSite", "name": "مصـ( الخير )ـعب", "url": "https://mosab.co.uk/ar/"},
+    "description": "كيف بنيت قسما للتعليقات لهذا الموقع الثابت، ونقلت إليه التعليقات القديمة من Blogger.",
+    "image": "https://mosab.co.uk/images/mosab-cigar.png",
+    "inLanguage": "ar",
+    "publisher": {
+      "@type": "Person",
+      "name": "Mosab Ibrahim",
+      "sameAs": ["https://www.github.com/mos3abof","https://fosstodon.org/@mos3abof","https://www.linkedin.com/in/mosab","https://twitter.com/mos3abof","https://www.youtube.com/@mos3abof13","https://www.instagram.com/mos3abof","https://www.facebook.com/mos3abof"]
+    }
+  }
+  </script><body><header class="al-site-header al-site-header--sticky"><a class=al-skip-link href=#main>انتقل إلى المحتوى</a><div class="al-page al-site-header__bar"><a class="al-lockup al-site-header__lockup" href=https://mosab.co.uk/ar/><img class="al-mark zt-logo" alt src=https://mosab.co.uk/images/logo.png><span class=al-wordmark>مصـ( الخير )ـعب</span></a><div class=al-site-header__end><a class="al-button al-button--icon al-button--quiet zt-search-link" aria-label=بحث href=https://mosab.co.uk/ar/search/ title=بحث><svg aria-hidden=true class=al-icon focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-search></use></svg></a><nav aria-label=الأقسام class=al-site-header__nav><ul><li><a aria-current=true href=https://mosab.co.uk/ar/blog/>تدويناتي</a><li><a href=https://mosab.co.uk/ar/projects/>مشاريعي</a><li><a href=https://mosab.co.uk/ar/resume/>سيرتي الذاتية</a><li class=site-nav__parent><a href=https://mosab.co.uk/ar/about/>من أنا</a><ul class=site-nav__children><li><a href=https://mosab.co.uk/ar/about/>من أنا</a><li><a href=https://mosab.co.uk/ar/hobbies/>هواياتي</a><li><a href=https://mosab.co.uk/ar/talks/>مشاركات عامة</a><li><a href=https://mosab.co.uk/ar/hacker-emblem/>شعار الهاكرز</a></ul></ul></nav><div class=al-site-header__tools><div class=al-site-header__extras><a class="al-button al-button--icon al-button--quiet zt-language" aria-label=English href=https://mosab.co.uk/blog/comments-section-neon/ hreflang=en lang=en title=English><span aria-hidden=true class=zt-language__key>En</span></a></div><button aria-label="التبديل إلى المظهر الفاتح" class="al-button al-button--icon al-button--quiet zt-theme" data-label-dark="التبديل إلى المظهر الداكن" data-label-light="التبديل إلى المظهر الفاتح" data-label-system="اتبع مظهر النظام" title="التبديل إلى المظهر الفاتح" data-theme-toggle type=button><svg class="al-icon zt-theme__system" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/theme/icons.svg#zt-icon-system></use></svg><svg class="al-icon zt-theme__light" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/theme/icons.svg#zt-icon-light></use></svg><svg class="al-icon zt-theme__dark" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/theme/icons.svg#zt-icon-dark></use></svg></button><button class="al-button al-button--icon al-button--quiet al-site-header__toggle" aria-controls=site-menu aria-expanded=false aria-label=القائمة data-site-menu-toggle type=button><svg class="al-icon al-site-header__open" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-menu></use></svg><svg class="al-icon al-site-header__close" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-close></use></svg></button></div></div></div><nav class="al-page al-site-header__menu" aria-label=الأقسام hidden id=site-menu><ul><li><a aria-current=true href=https://mosab.co.uk/ar/blog/>تدويناتي</a><li><a href=https://mosab.co.uk/ar/projects/>مشاريعي</a><li><a href=https://mosab.co.uk/ar/resume/>سيرتي الذاتية</a><li class=site-nav__parent><a href=https://mosab.co.uk/ar/about/>من أنا</a><ul class=site-nav__children><li><a href=https://mosab.co.uk/ar/about/>من أنا</a><li><a href=https://mosab.co.uk/ar/hobbies/>هواياتي</a><li><a href=https://mosab.co.uk/ar/talks/>مشاركات عامة</a><li><a href=https://mosab.co.uk/ar/hacker-emblem/>شعار الهاكرز</a></ul></ul><div class=al-site-header__menu-tools><a class="al-button al-button--icon al-button--quiet zt-language" aria-label=English href=https://mosab.co.uk/blog/comments-section-neon/ hreflang=en lang=en title=English><span aria-hidden=true class=zt-language__key>En</span></a></div></nav></header><main id=main tabindex=-1><div class="al-page zt-main zt-doc-layout zt-doc-layout--toc"><nav aria-label="في هذه الصفحة" class="al-toc zt-toc"><p aria-hidden=true class=al-toc__title>في هذه الصفحة<ul><li><a href=#lbny>البنية</a><li><a href=#msr-rsl-lt-lyq-bltfsyl>مسار إرسال التعليق بالتفصيل</a><li><a href=#msr-lmwfq>مسار الموافقة</a><li><a href=#msr-lbn>مسار البناء</a><li><a href=#q-d-lbynt>قاعدة البيانات</a><li><a href=#lmdh-hdhh-l-dwt>لماذا هذه الأدوات؟</a><li><a href=#jsr-byn-lmyn>جسر بين عالمين</a><li><a href=#l-mn-dwn-tsjyl-dkhwl>الأمان دون تسجيل دخول</a><li><a href=#m-ldhy-ttlbh-l-mr>ما الذي تطلبه الأمر؟</a></ul></nav><article aria-labelledby=zt-title class=zt-doc><nav aria-label="مسار التنقل" class="al-breadcrumbs zt-breadcrumbs"><ol><li><a href=https://mosab.co.uk/ar/>الرئيسية</a><li><a href=https://mosab.co.uk/ar/blog/>التدوينات</a><li><a aria-current=page href=https://mosab.co.uk/ar/blog/comments-section-neon/>قسم للتعليقات باستخدام Neon وCloudflare</a></ol></nav><header class=zt-doc__head><h1 class=zt-doc__title id=zt-title>قسم للتعليقات باستخدام Neon وCloudflare</h1><p class="al-lede zt-doc__lede">كيف بنيت قسما للتعليقات لهذا الموقع الثابت، ونقلت إليه التعليقات القديمة من Blogger.<p class=zt-meta><span><time datetime=2026-05-15>15 مايو، 2026</time></span></header><div class="al-prose zt-prose"><p>بين عامي 2006 و2014، كانت لي مدونة عربية على Blogger.com. وبالتوازي معها، وإن كان ذلك بعد بضع سنوات من بدء المدونة، كان لي أيضا موقع شخصي (على النطاق mos3abof.com في البداية، ثم mosab.co.uk الآن). مرت المدونة والموقع بمراحل عديدة من الترقية والتعديل وتغيير الغرض، ودُمجا وفُصلا عدة مرات على مر السنين. ومؤخرا، قررت أن أستورد التدوينات العربية إلى قسم المدونة في هذا الموقع مرة أخرى، وأن أجعل الموقع متعدد اللغات.<p>كنت سعيدا بالنتيجة، مع تعديل بسيط في مظهر الموقع بين الحين والآخر، لكنني افتقدت التعليقات. كانت التعليقات جزءا من روح المدونة، وبدونها كانت التدوينات المستوردة ناقصة. لذلك قمت في إحدى عطلات نهاية الأسبوع الماضية بنقل التعليقات إلى ملفات <code>comments.toml</code>، فأصبحت كل التعليقات التي كانت على Blogger.com موجودة هنا أيضا! وبدأت التدوينات تشعرني بأنها في "بيتها" من جديد!<p>لكن شيئا ما ظل ناقصا: القدرة على كتابة تعليقات جديدة. إذا أردت أن تترك تعليقا على تدوينة قديمة أو جديدة، فلم يكن هناك ببساطة مكان ترسله إليه.<p>كنت أنوي إصلاح ذلك منذ فترة، وفي عطلة نهاية الأسبوع هذه فعلتها أخيرا.<div class="zt-separator zt-separator--dingbats zt-separator--gap-sm zt-separator--size-xl zt-separator--width-1-2" role=separator><span aria-hidden=true>✦ ✦ ✦</span></div><p>المشكلة الأساسية في التعليقات على المواقع الثابتة هي أن الموقع الثابت ليس له خادم. عندما تضغط على زر "إرسال" في نموذج ما، لا بد من وجود شيء يستقبل الطلب، ويتحقق من صحته، ويخزنه في مكان ما. واستضافة الملفات الثابتة لا تفعل شيئا من ذلك.<p>هناك مخرجان. إما أن تعهد بالأمر إلى خدمة تعليقات خارجية (أشهرها Disqus، وهناك بدائل أصغر)، أو أن تبني خلفية برمجية (backend) صغيرة بنفسك وتحتفظ بالتحكم في البيانات. استخدمت Disqus من قبل في إحدى النسخ السابقة من الموقع، ولم أكن من كبار المعجبين به. هو خدمة جيدة، لكنه لم ينسجم مع مظهر موقعي مهما فعلت، وأصابني بالصداع وأنا أحاول أن أجعله يعمل كما ينبغي مع المحتوى العربي (من اليمين إلى اليسار).<p>وهناك مشكلة أعمق لم أرتح لها في الخدمات الخارجية: حمولة أدوات التتبع، والإعلانات، والإلحاح المستمر لإنشاء حساب.<p>كما أن بناء الخلفية البرمجية هو المشكلة الأكثر إثارة للاهتمام، لذا كان هذا ما فعلته.<h2 id=lbny>البنية</h2><p>شكل الحل في لمحة سريعة:<figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>flowchart LR
+    subgraph Browser [المتصفح]
+        A[نموذج التعليق]
+    end
+    subgraph CF [Cloudflare]
+        B[Worker]
+        T[Turnstile]
+    end
+    subgraph N [Neon]
+        D[(PostgreSQL)]
+    end
+    subgraph GH [GitHub]
+        I[Issue]
+        E[Approve Action]
+        BW[Build Action]
+        R[المستودع]
+    end
+    A -->|POST JSON| B
+    B &lt;-->|التحقق من الرمز| T
+    B -->|INSERT pending| D
+    B -->|فتح issue| I
+    I -->|وسم approved| E
+    E -->|UPDATE approved| D
+    E -->|workflow_call| BW
+    BW -->|SELECT approved| D
+    BW -->|zola build| R
+    R --> S([الموقع المنشور])</pre></figure><p>يرسل نموذج في الصفحة بيانات JSON إلى Cloudflare Worker. يتحقق الـWorker من صحة المدخلات، ومن رمز CAPTCHA الخاص بـ Turnstile، ويحسب بصمة (hash) البريد الإلكتروني وعنوان الـIP، ثم يضيف التعليق إلى Neon بالحالة <code>status = 'pending'</code>. بعد ذلك يفتح issue على GitHub تحتوي على نص التعليق لمراجعته. وعندما أضيف الوسم <code>approved</code> إلى تلك الـissue، يغيّر أحد مسارات عمل Actions الحالة إلى <code>'approved'</code> في قاعدة البيانات، ويغلق الـissue، ويستدعي مسار البناء. يستعلم البناء عن كل التعليقات الموافق عليها، ويكتب ملفات <code>comments.toml</code> مؤقتة في مساحة العمل، ويشغّل <code>zola build</code>، ثم ينشر الموقع. لا تُضاف ملفات TOML إلى المستودع أبدا.<h2 id=msr-rsl-lt-lyq-bltfsyl>مسار إرسال التعليق بالتفصيل</h2><figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>sequenceDiagram
+    actor User as الزائر
+    participant Form as النموذج
+    participant TS as Turnstile
+    participant W as Cloudflare Worker
+    participant DB as Neon PostgreSQL
+    participant GH as GitHub API
+    User->>Form: يكتب الاسم والتعليق
+    Form->>TS: الأداة تحل التحدي
+    TS-->>Form: رمز يستخدم مرة واحدة
+    Form->>W: #8206;POST {author, text, email, token, ...}#8206;
+    W->>W: التحقق من مصدر الطلب (CORS)
+    W->>W: التحقق من أن الطلب POST
+    W->>W: التحقق من حقل المصيدة
+    W->>W: التحقق من المدخلات
+    W->>TS: التحقق من الرمز وعنوان الزائر
+    TS-->>W: success: true
+    W->>W: #8206;SHA-256(email), SHA-256(IP)#8206;
+    W->>DB: #8206;INSERT INTO comments ...#8206;
+    DB-->>W: أضيف الصف
+    W-->>Form: #8206;201 {ok: true}#8206;
+    W-)GH: فتح issue في انتظار المراجعة
+    Form-->>User: نُشر التعليق!</pre></figure><p>قبل الإضافة إلى قاعدة البيانات، يوحّد الـWorker نهايات الأسطر إلى <code>&lt;br /></code> حتى تظهر الفواصل بين فقرات التعليق بشكل صحيح في قالب Zola، الذي يُخرج النص بصيغة HTML خام بعد تهريب (escaping) كل ما عدا ذلك.<p>تُفتح الـissue عن طريق <code>ctx.waitUntil</code>، أي أن الـWorker يعيد الاستجابة 201 إلى المتصفح فورا، وينشئ الـissue في الخلفية، دون أن ينتظرها صاحب التعليق.<h2 id=msr-lmwfq>مسار الموافقة</h2><figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>sequenceDiagram
+    actor Me as أنا
+    participant GH as GitHub Issues
+    participant A as Approve Action
+    participant DB as Neon PostgreSQL
+    participant B as Build Action
+    GH->>Me: إشعار بوجود تعليق جديد
+    Me->>GH: إضافة الوسم approved
+    GH->>A: حدث issues.labeled
+    A->>A: التحقق من أن مالك المستودع أضاف الوسم
+    A->>DB: #8206;UPDATE SET status='approved'#8206;
+    DB-->>A: حُدّث الصف
+    A->>GH: إغلاق الـissue
+    A->>B: workflow_call
+    B->>DB: SELECT لكل التعليقات الموافق عليها
+    DB-->>B: الصفوف مجمعة حسب post_slug
+    B->>B: كتابة comments.toml ثم zola build
+    B->>B: النشر إلى gh-pages</pre></figure><p>لا يعمل مسار الموافقة إلا إذا أضاف الوسم مالك المستودع، ويجري التحقق من ذلك عن طريق <code>github.actor == github.repository_owner</code>. إذا أضاف الوسم أي شخص آخر، يجري تخطي المهمة بالكامل.<h2 id=msr-lbn>مسار البناء</h2><figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>sequenceDiagram
+    participant GH as GitHub Actions
+    participant A as Build Action
+    participant DB as Neon PostgreSQL
+    participant R as المستودع
+    GH->>A: workflow_call من مسار الموافقة
+    A->>R: checkout main
+    A->>DB: SELECT لكل التعليقات الموافق عليها
+    DB-->>A: الصفوف مجمعة حسب post_slug
+    A->>A: كتابة ملف comments.toml لكل تدوينة
+    Note over A: الملفات موجودة في مساحة عمل الـCI فقط
+    A->>A: zola build (يقرأ ملفات toml)
+    A->>R: نشر public إلى gh-pages</pre></figure><p>برنامج التصدير مكتوب بلغة Python دون تعقيد، مع <code>psycopg2</code> و<code>tomli-w</code>. يستعلم عن كل التعليقات الموافق عليها، ويجمعها حسب <code>post_slug</code>، ثم يكتب ملف <code>comments.toml</code> واحدا في مجلد كل تدوينة. يقرأ Zola بعدها هذه الملفات أثناء البناء، تماما كما يفعل مع تعليقات Blogger القديمة. لا تُضاف ملفات <code>comments.toml</code> إلى Git أبدا، ويجري التخلص من مساحة عمل الـCI بعد انتهاء البناء.<h2 id=q-d-lbynt>قاعدة البيانات</h2><p>جدول واحد، دون ORM، ودون إطار عمل لإدارة الـmigrations:<pre><code data-lang=sql>CREATE TABLE IF NOT EXISTS comments (
+  id                   UUID        PRIMARY KEY DEFAULT gen_random_uuid(),
+  post_slug            TEXT        NOT NULL,
+  lang                 TEXT        NOT NULL DEFAULT 'en',
+  author               TEXT        NOT NULL,
+  email_hash           TEXT,          -- SHA-256(lower(trim(email))), for Gravatar only
+  website              TEXT,          -- optional; becomes profile_url in TOML
+  text                 TEXT        NOT NULL,
+  status               TEXT        NOT NULL DEFAULT 'pending',  -- Worker always sets explicitly
+  ip_hash              TEXT,          -- SHA-256(IP), never the raw address
+  submitted_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
+  is_author            BOOLEAN     NOT NULL DEFAULT false,
+  -- Fields populated only for comments imported from Blogger
+  avatar_url           TEXT,
+  profile_url          TEXT,
+  blogger_comment_url  TEXT        UNIQUE
+);
+
+CREATE INDEX IF NOT EXISTS comments_slug_status_date
+  ON comments (post_slug, status, submitted_at);
+</code></pre><p>يستحق العمود <code>email_hash</code> وقفة قصيرة. يستخدم Gravatar بصمة SHA-256 لعنوان البريد الإلكتروني، بعد تحويله إلى أحرف صغيرة وحذف المسافات من طرفيه، للعثور على الصورة الشخصية، لذا يكفي تخزين البصمة. لا يصل العنوان الأصلي إلى قاعدة البيانات أبدا. وينطبق الأمر نفسه على عنوان الـIP: تُحسب بصمته قبل الإضافة، ولا فائدة منها إلا إذا أردت يوما أن أحدّ من عدد الطلبات حسب الهوية، دون أن أعرف من هو الشخص.<p>أما العمود <code>blogger_comment_url</code> فلا يُملأ إلا للتعليقات المستوردة من أرشيف Blogger القديم، وتتركه التعليقات الجديدة فارغا (null). ويمنع القيد <code>UNIQUE</code> استيراد تعليق Blogger نفسه مرتين.<h2 id=lmdh-hdhh-l-dwt>لماذا هذه الأدوات؟</h2><p><strong>Neon</strong> هي قاعدة بيانات PostgreSQL دون خادم (serverless). تجري الاتصالات بها عبر HTTP باستخدام مكتبتهم <code>@neondatabase/serverless</code>، وهو أمر بالغ الأهمية عندما تكون خلفيتك البرمجية دالة على الحافة (edge function) قد تعمل في عشرات المواقع: لا يمكنك الاحتفاظ باتصال TCP تقليدي مفتوح. الباقة المجانية من Neon سخية، ولغة SQL هي SQL التي نعرفها، ويمكنني فحص الصفوف أو تعديلها مباشرة من لوحة التحكم الخاصة بهم دون تثبيت أي شيء.<p><strong>Cloudflare Workers</strong> كانت الخيار البديهي لطبقة الـAPI، لأن النطاق موجود بالفعل على Cloudflare، ولأن الـWorkers تعمل على الحافة. الباقة المجانية سخية إلى حد العبث بالنسبة لمدونة شخصية. كما أن Turnstile، أداة الـCAPTCHA التي أستخدمها للحماية من الروبوتات، هي أيضا من منتجات Cloudflare، لذا فالتحقق من جهة الخادم ليس إلا استدعاء داخليا واحدا للـAPI.<p><strong>GitHub Actions</strong> تتولى الإشراف على التعليقات، ونشر الموقع، ونشر الـWorker. يعمل مسار البناء عند الـpush إلى <code>main</code>، وعند <code>repository_dispatch</code>، وكمسار قابل لإعادة الاستخدام عن طريق <code>workflow_call</code>. وعند الـpush إلى <code>main</code> ينشر أيضا الـCloudflare Worker عن طريق <code>wrangler deploy</code>، فتُنشر تغييرات الـWorker والموقع معا. أما مسار الموافقة فيعمل عند إضافة وسم إلى أي issue، ويتحقق من أن الفاعل هو مالك المستودع، ثم يغيّر الحالة في Neon، ويستدعي مسار البناء. لا توجد خطوة نشر منفصلة: مسار البناء نفسه يعمل أيا كان ما أطلقه.<h2 id=jsr-byn-lmyn>جسر بين عالمين</h2><p>أغرب ما في الأمر هو إعادة توليد الملفات الثابتة كلما ترك أحدهم تعليقا. لماذا لا تُقرأ التعليقات من قاعدة البيانات وقت الطلب؟<p>لأن هذا موقع ثابت. لا يوجد "وقت طلب" بهذا المعنى. يُولّد الـHTML مرة واحدة وقت البناء، وليس لكل زائر. يقرأ Zola ملفات <code>.toml</code> الموجودة بجوار كل تدوينة أثناء البناء، ويدرج التعليقات في قالب الصفحة. كانت شيفرة العرض هذه مكتوبة وتعمل بالفعل لتعليقات Blogger القديمة، المخزنة بالصيغة نفسها. والإبقاء على الصيغة نفسها مع مصدر جديد يعني أن طبقة العرض لن تحتاج إلى التغيير أبدا.<p>وُجدت خطوة البناء إذن لتكون جسرا بين عالمين:<figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>flowchart LR
+    subgraph live [العالم الحي]
+        direction TB
+        F[نموذج التعليق] --> W[Worker] --> DB[(Neon)]
+    end
+    subgraph build [البناء]
+        direction TB
+        X[برنامج التصدير] --> T[comments.toml] --> Z[Zola] --> P[صفحة HTML]
+    end
+    DB -->|SELECT وقت البناء| X</pre></figure><p>برنامج التصدير هو الشيء الوحيد الذي يعبر الحدود بين العالمين. يعمل في بداية كل بناء، سواء أطلقه push إلى <code>main</code> أو مسار الموافقة، فيسحب الصفوف الموافق عليها من Neon، ويكتبها في مساحة العمل حيث يستطيع Zola أن يجدها. الملفات مؤقتة: يقرأها Zola، وينتج الـHTML، ثم تختفي باختفاء الـrunner. لا يُكتب أي شيء في المستودع.<p>كانت نسخة سابقة من هذا النظام تضيف ملفات <code>comments.toml</code> إلى المستودع في commit بعد كل تعليق جديد، ثم تترك للـpush الناتج أن يطلق البناء. نجح ذلك، لكنه كان يعني أن كل تعليق ينشئ commit، فامتلأ تاريخ المستودع بالضجيج، وكان من الممكن أن يحدث تسابق (race) إذا وصل تعليق ثان بينما لا يزال التصدير الأول يعمل. الاستعلام وقت البناء أبسط، ويجنبنا كل ذلك.<p>لا يزال ظهور التعليق يستغرق بضع دقائق، لأن بناء كاملا يجب أن يجري أولا. وهي مقايضة مقبولة لمدونة شخصية.<h2 id=l-mn-dwn-tsjyl-dkhwl>الأمان دون تسجيل دخول</h2><p>تعمدت ألا أشترط تسجيل الدخول. فالحاجز أمام التعليق على مدونة شخصية مرتفع بالفعل، ومعظم الناس يقرؤون ثم يمضون. ولن توقف إضافة جدار لتسجيل الدخول التعليقات المزعجة (spam)، بل ستوقف القلة الذين قد يكون لديهم حقا ما يقولونه.<p>وهذا هو الموجود بدلا من ذلك:<p><strong>Cloudflare Turnstile</strong> موجود على النموذج. لا يكاد المستخدمون الحقيقيون يلاحظونه، ويعمل جيدا ضد الروبوتات. وعلى عكس reCAPTCHA، لا يبني ملفا سلوكيا عن زوار موقعك.<p><strong>حقل المصيدة (honeypot)</strong> مخفي عن المتصفحات الحقيقية، لكنه مرئي للروبوتات التي تكشط الـDOM. أي تعليق يصل وهذا الحقل مملوء يتلقى استجابة <code>201</code> صامتة، ويجري تجاهله فورا. فيظن الروبوت أنه نجح.<p><strong>الـCORS مقيد</strong> بالنطاق <code>mosab.co.uk</code>. يرفض الـWorker الطلبات القادمة من أي مصدر آخر في أول خطوة من معالجة الطلب، قبل قراءة محتواه أو لمس قاعدة البيانات.<p><strong>التحقق من المدخلات</strong> يفحص كل الحقول: طول اسم الكاتب، وطول النص، وصيغة الـslug الخاص بالتدوينة (تعبير نمطي صارم: <code>^[a-z0-9/_-]+$</code>)، وصحة الرابط في حقل الموقع الاختياري.<p><strong>لا يُخزن أي شيء حساس في صورته الأصلية.</strong> لا يُستخدم البريد الإلكتروني، إن وُجد، إلا للعثور على صورة Gravatar. ويحسب الـWorker بصمته باستخدام SHA-256 قبل الإضافة. ويعامَل عنوان الـIP الخاص بالزائر بالطريقة نفسها.<p>طبقات الأمان بالترتيب:<figure class=zt-mermaid><pre class=zt-mermaid__source dir=ltr>flowchart TD
+    R[طلب وارد] --> C1{هل المصدر صحيح؟}
+    C1 -->|لا| X1[#8206;403 Forbidden#8206;]
+    C1 -->|نعم| C2{هل الطلب POST؟}
+    C2 -->|لا| X2[#8206;405 Method Not Allowed#8206;]
+    C2 -->|نعم| C3{هل حقل المصيدة فارغ؟}
+    C3 -->|لا| X3[201 تجاهل صامت]
+    C3 -->|نعم| C4{هل المدخلات صحيحة؟}
+    C4 -->|لا| X4[#8206;400 Bad Request#8206;]
+    C4 -->|نعم| C5{هل نجح تحقق Turnstile؟}
+    C5 -->|لا| X5[#8206;400 CAPTCHA failed#8206;]
+    C5 -->|نعم| OK[إضافة التعليق وفتح issue]</pre></figure><p>يصل كل تعليق إلى قاعدة البيانات بالحالة <code>pending</code>، ولا يراه أحد حتى أوافق عليه. وآلية الموافقة هي issue على GitHub: يفتح الـWorker واحدة لكل تعليق، فأقرأ النص، وإذا بدا لي مناسبا أضيف الوسم <code>approved</code>. يلتقط أحد مسارات عمل Actions حدث إضافة الوسم، ويغيّر الحالة في قاعدة البيانات، ويغلق الـissue، ويطلق البناء. وإذا كان التعليق مزعجا، أغلق الـissue دون إضافة الوسم، ويبقى التعليق معلقا إلى الأبد.<p>لا بنية تحتية للبريد الإلكتروني، ولا لوحة إدارة، ولا استعلامات من لوحة التحكم. صندوق الـissues هو نفسه طابور المراجعة.<h2 id=m-ldhy-ttlbh-l-mr>ما الذي تطلبه الأمر؟</h2><p>يتكون النظام كله من سبع قطع:<ol><li>ملف SQL migration: أمر <code>CREATE TABLE</code> واحد وأمر <code>CREATE INDEX</code> واحد.<li>برنامج Python يعمل مرة واحدة، يستورد كل تعليقات Blogger الموجودة من ملفات TOML المصدّرة إلى Neon، لتصبح قاعدة البيانات المصدر الوحيد للحقيقة.<li>برنامج Cloudflare Worker بلغة TypeScript (حوالي 150 سطرا): CORS، وحقل المصيدة، والتحقق من المدخلات، والتحقق من Turnstile، وحساب بصمات SHA-256، والإضافة إلى قاعدة البيانات بالحالة <code>pending</code>، وإنشاء issue على GitHub.<li>مسار عمل للمراجعة (حوالي 30 سطرا من YAML): يعمل عند إضافة وسم إلى issue، ويتحقق من أن الفاعل هو مالك المستودع، ويشغّل برنامج الموافقة، ويغلق الـissue، ويستدعي مسار البناء.<li>برنامج Python للموافقة (حوالي 30 سطرا): يستخرج الـUUID الخاص بالتعليق من نص الـissue، ويجعل <code>status = 'approved'</code> في Neon.<li>برنامج Python للتصدير (حوالي 60 سطرا): يتصل بـ Neon، ويجمع الصفوف حسب الـslug، ويكتب ملفات <code>comments.toml</code> في مساحة العمل باستخدام <code>tomli-w</code>.<li>قالبان جزئيان (partials) لـ Zola: أحدهما لعرض قائمة التعليقات (بما في ذلك حالة عدم وجود تعليقات)، والآخر للنموذج نفسه، مع دعم الاتجاهين للعربية والإنجليزية.</ol><p>ستجدون النموذج في نهاية هذه التدوينة. تخضع التعليقات للمراجعة، لذا سيظهر تعليقكم بعد أن تتاح لي فرصة مراجعته.</div><div class=zt-terms><h2 class=zt-terms__title>الوسوم</h2><ul class="al-cluster zt-terms__list" role=list><li><a class=zt-term href=https://mosab.co.uk/ar/tags/عبقرينو/>عبقرينو</a></ul></div><section aria-labelledby=s-comments-title class=s-comments dir=rtl><h2 class=s-comments__title id=s-comments-title>تعليقات</h2><ol class=s-comments__list role=list><li><article class=s-comment><header class=s-comment__head><img alt="Mosab Ibrahim" class="al-avatar s-comment__avatar" src="https://www.gravatar.com/avatar/b7eab20f1098b1f93ffc8d16c57cf14bf1f592f8ff8538e5248167f1b13e2caf?s=72&d=identicon" height=36 loading=lazy width=36><div class=s-comment__meta><span class=s-comment__author> <a rel="noopener noreferrer" href=https://mosab.co.uk target=_blank>Mosab Ibrahim</a> </span><span class=s-comment__when> <time datetime=2026-05-16T02:46:02.617438+00:00>١٦ مايو، ٢٠٢٦ · ٢:٤٦ ص</time> </span></div></header><div class=s-comment__body>Hello, world! These things are working! :)</div></article><li><article class=s-comment><header class=s-comment__head><img class="al-avatar s-comment__avatar" src="https://www.gravatar.com/avatar/84c158f08c02eb4073b16acd218386084252f770556ba5fc8d528eb3ca667192?s=72&d=identicon" alt=Tom height=36 loading=lazy width=36><div class=s-comment__meta><span class=s-comment__author> <a rel="noopener noreferrer" href=https://fridgecow.com target=_blank>Tom</a> </span><span class=s-comment__when> <time datetime=2026-06-07T04:29:58.725854+00:00>٧ يونيو، ٢٠٢٦ · ٤:٢٩ ص</time> </span></div></header><div class=s-comment__body>Very cool! Hope the bots never see this post about the honeypot ;)</div></article></ol></section><section aria-label="اترك تعليقاً" class=s-comment-form dir=rtl><button aria-controls=cmnt-form-body aria-expanded=false class=al-button id=cmnt-form-toggle type=button><svg aria-hidden=true class=al-icon focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-edit></use></svg>اترك تعليقاً</button><div hidden id=cmnt-form-body><div class=s-comment-form__head><h2 class=s-comments__title>اترك تعليقاً</h2><button aria-label="إغلاق نموذج التعليق" class="al-button al-button--icon al-button--quiet" id=cmnt-form-close type=button><svg aria-hidden=true class=al-icon focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-close></use></svg></button></div><form class=s-comment-form__form id=comment-form novalidate><div aria-hidden=true class=s-comment-form__trap><label for=cmnt-website-url>Website URL</label><input autocomplete=off id=cmnt-website-url name=website_url tabindex=-1></div><div class=al-field><label class=al-label for=cmnt-author>الاسم <span aria-hidden=true class=s-comment-form__required>*</span></label><input autocomplete=name class=al-input id=cmnt-author maxlength=100 name=author placeholder=اسمك required></div><div class=al-field><label class=al-label for=cmnt-email>البريد الإلكتروني (اختياري)</label><input placeholder="يُستخدم للصورة الشخصية فقط، ولن يُنشر" autocomplete=email class=al-input dir=ltr id=cmnt-email maxlength=254 name=email type=email></div><div class=al-field><label class=al-label for=cmnt-website>الموقع الإلكتروني (اختياري)</label><input autocomplete=url class=al-input dir=ltr id=cmnt-website maxlength=200 name=website placeholder=https://موقعك.com type=url></div><div class=al-field><label class=al-label for=cmnt-text>التعليق <span aria-hidden=true class=s-comment-form__required>*</span></label><textarea placeholder="شاركنا أفكارك…" class=al-textarea id=cmnt-text maxlength=5000 name=text required rows=6></textarea></div><div class=cf-turnstile data-sitekey=0x4AAAAAADPjTVV4b4KS6DQY data-size=normal data-theme=auto></div><div class=s-comment-form__actions><button class="al-button al-button--primary" id=cmnt-submit>نشر التعليق</button><p aria-live=polite class=s-comment-form__status hidden id=cmnt-status role=status></div></form></div></section><script async defer src=https://challenges.cloudflare.com/turnstile/v0/api.js></script><script>(function () {
+  'use strict';
+
+  const toggle  = document.getElementById('cmnt-form-toggle');
+  const body    = document.getElementById('cmnt-form-body');
+  const close   = document.getElementById('cmnt-form-close');
+
+  toggle.addEventListener('click', function () {
+    toggle.hidden = true;
+    toggle.setAttribute('aria-expanded', 'true');
+    body.removeAttribute('hidden');
+    body.querySelector('input:not([tabindex="-1"]), textarea').focus();
+  });
+
+  close.addEventListener('click', function () {
+    body.setAttribute('hidden', '');
+    toggle.hidden = false;
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.focus();
+  });
+
+  const POST_SLUG  = "blog/2026-05-15-comments-section-neon";
+  const LANG       = "ar";
+  const API_URL    = "https://api.mosab.co.uk/comments";
+
+  const MSG_SUBMIT     = "نشر التعليق";
+  const MSG_SUBMITTING = "جارٍ النشر…";
+  const MSG_SUCCESS    = "تم نشر تعليقك وسيظهر على الموقع قريباً.";
+  const MSG_ERROR      = "حدث خطأ ما. يرجى المحاولة مرة أخرى.";
+
+  const form   = document.getElementById('comment-form');
+  const submit = document.getElementById('cmnt-submit');
+  const status = document.getElementById('cmnt-status');
+
+  function setStatus(msg, ok) {
+    status.textContent = msg;
+    status.dataset.state = ok ? 'success' : 'error';
+    status.hidden = false;
+  }
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    const tsInput = form.querySelector('[name="cf-turnstile-response"]');
+    const tsToken = tsInput ? tsInput.value : '';
+    if (!tsToken) {
+      setStatus(MSG_ERROR, false);
+      return;
+    }
+
+    submit.disabled = true;
+    submit.textContent = MSG_SUBMITTING;
+    status.hidden = true;
+
+    const payload = {
+      post_slug:              POST_SLUG,
+      lang:                   LANG,
+      author:                 (form.querySelector('[name="author"]').value   || '').trim(),
+      email:                  (form.querySelector('[name="email"]').value    || '').trim(),
+      website:                (form.querySelector('[name="website"]').value  || '').trim(),
+      text:                   (form.querySelector('[name="text"]').value     || '').trim(),
+      website_url:            (form.querySelector('[name="website_url"]').value || ''),
+      cf_turnstile_response:  tsToken,
+    };
+
+    try {
+      const res = await fetch(API_URL, {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify(payload),
+      });
+
+      if (res.ok) {
+        form.reset();
+        if (window.turnstile) window.turnstile.reset();
+        setStatus(MSG_SUCCESS, true);
+      } else {
+        setStatus(MSG_ERROR, false);
+      }
+    } catch (_) {
+      setStatus(MSG_ERROR, false);
+    } finally {
+      submit.disabled = false;
+      submit.textContent = MSG_SUBMIT;
+    }
+  });
+})();</script><nav aria-label="للمزيد من القراءة" class=zt-pager><a class="al-card al-card--interactive zt-pager__link zt-pager__link--prev" href=https://mosab.co.uk/ar/blog/straight-path/ rel=prev> <span class=zt-pager__label><svg class="al-icon al-icon--sm zt-pager__back" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-arrow></use></svg>السابق</span> <span class=zt-pager__title>صِرَاطٌ مُستَقِيم</span> </a><a class="al-card al-card--interactive zt-pager__link zt-pager__link--next" href=https://mosab.co.uk/ar/blog/careerhunt-and-side-quests/ rel=next> <span class=zt-pager__label>التالي<svg class="al-icon al-icon--sm al-mirror" aria-hidden=true focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-arrow></use></svg></span> <span class=zt-pager__title>تطبيق CareerHunt وقصص أخرى!</span> </a></nav></article></div></main><div class=al-page><footer class=al-footer><div class=site-footer__sign><div class=al-footer__legal><p>© <bdi>2026</bdi> مصعب إبراهيم. جميع الحقوق محفوظة.<p><a class="al-link al-link--muted" href=https://github.com/ArabesqueLabs/zola-theme-arabesque>آرابيسك</a>، القالب الذي يعمل به هذا الموقع، مفتوح المصدر ♥</div><a aria-label="جليدر: شعار الهاكرز" title="جليدر: شعار الهاكرز" class=site-emblem href=https://mosab.co.uk/ar/hacker-emblem/> <svg viewbox="0 0 30 30" aria-hidden=true class=al-mark focusable=false xmlns=http://www.w3.org/2000/svg><g fill=none stroke=currentColor stroke-width=1.25><rect height=28.75 width=28.75 x=0.625 y=0.625 /><path d="M10 0.625V29.375M20 0.625V29.375M0.625 10H29.375M0.625 20H29.375"/></g><g fill=currentColor><circle cx=15 cy=5 r=3.4 /><circle cx=25 cy=15 r=3.4 /><circle cx=5 cy=25 r=3.4 /><circle cx=15 cy=25 r=3.4 /><circle cx=25 cy=25 r=3.4 /></g></svg> </a></div><nav aria-label=المزيد class=zt-footer-nav><ul class=al-footer__links><li><a href=https://mosab.co.uk/ar/archive/>الأرشيف</a><li><a href=https://mosab.co.uk/ar/tags/>الوسوم</a><li><a href=https://mosab.co.uk/ar/contact/>تواصل معي</a><li><a aria-label="خلاصة Atom" title="خلاصة Atom" class=zt-footer-icon href=https://mosab.co.uk/ar/atom.xml><svg aria-hidden=true class=al-icon focusable=false><use href=https://mosab.co.uk/arabesque/theme/icons.svg#zt-icon-feed></use></svg></a></ul></nav></footer></div><a class=al-back-to-top data-after=0.5 href=#top><svg aria-hidden=true class=al-icon focusable=false><use href=https://mosab.co.uk/arabesque/icons.svg#al-icon-arrow-up></use></svg>العودة إلى الأعلى</a><script id=zt-strings type=application/json>{"aria_to_homepage":"الصفحة الرئيسية","back_to_top":"العودة إلى الأعلى","breadcrumb":"مسار التنقل","by":"بقلم","code":"شيفرة","comment_form_close":"إغلاق نموذج التعليق","comment_form_email_label":"البريد الإلكتروني (اختياري)","comment_form_email_placeholder":"يُستخدم للصورة الشخصية فقط، ولن يُنشر","comment_form_error":"حدث خطأ ما. يرجى المحاولة مرة أخرى.","comment_form_name_label":"الاسم","comment_form_name_placeholder":"اسمك","comment_form_submit":"نشر التعليق","comment_form_submitting":"جارٍ النشر…","comment_form_success":"تم نشر تعليقك وسيظهر على الموقع قريباً.","comment_form_text_label":"التعليق","comment_form_text_placeholder":"شاركنا أفكارك…","comment_form_title":"اترك تعليقاً","comment_form_website_label":"الموقع الإلكتروني (اختياري)","comment_form_website_placeholder":"https://موقعك.com","comments_blogger_note":"تعليقات تاريخية مستوردة من مدوّنة Blogger","comments_empty_body":"كن أول من يشارك رأيه.","comments_empty_heading":"لا تعليقات بعد","comments_post_author":"صاحب التدوينة","comments_title":"تعليقات","comments_view_original":"عرض التعليق الأصلي على Blogger","copied":"نُسخ","copy":"نسخ","copy_failed":"تعذّر النسخ. النص محدد، فيمكنك نسخه بنفسك.","copyright":"© %year %name.","credit":"بُني باستخدام %zola ونظام التصميم %arabesque.","date_format":"d MMMM، y","date_locale":"ar_EG","done":"تم","draft":"مسودة","error":"خطأ","feed":"خلاصة Atom","footer_nav":"المزيد","gallery_item":"الصورة %n من %total","gear_activities":"الأنشطة","gear_distance":"المسافة","gear_first_use":"أول استخدام","gear_no_photo":"الصورة قريبا","gist_view":"اعرض الـ gist على GitHub","glider_title":"جليدر: شعار الهاكرز","home":"الرئيسية","instagram":"منشور على Instagram","instagram_view":"اعرض هذا المنشور على Instagram","latest":"الأحدث","list_sep":"، ","marginnote_toggle":"اعرض الملاحظة الجانبية","menu":"القائمة","more_pages":"للمزيد من القراءة","new_tab":"(يُفتح في علامة تبويب جديدة)","newer":"التالي","next":"التالي","next_post":"التدوينة التالية","next_posts":"التالي ←","not_found_header":"الصفحة التي تبحث عنها غير موجودة","not_found_text":"يبدو أن هذه الصفحة قد اختفت في متاهة الإنترنت! تحقق من الرابط، أو عُد إلى الصفحة الرئيسية.","not_found_title":"الصفحة غير موجودة","note":"ملاحظة","nothing_action":"اذهب إلى الصفحة الرئيسية","nothing_text":"لا صفحات في هذا القسم بعد.","nothing_title":"لا شيء هنا بعد","older":"السابق","on_this_page":"في هذه الصفحة","page_n":"الصفحة %n","pages_count":"صفحات","pagination":"التنقل بين الصفحات","pdf":"مستند PDF","pdf_download":"نزّل ملف PDF","post_list":"الأرشيف","posted_in":"في","posted_on":"نُشِرَت في","prev_post":"التدوينة السابقة","previous":"السابق","previous_posts":"→ السابق","project_cover":"لقطة شاشة من %title","project_source":"المصدر","project_source_github":"المصدر على GitHub","project_website":"الصفحة الرئيسية","published":"نُشر","range":"%from إلى %to من %total","reading_time":"قراءة في %n د","search":"بحث","search_clear":"امسح البحث","search_failed":"تعذّر تحميل فهرس البحث. تحقّق من اتصالك، ثم حاول مجددًا.","search_label":"ابحث في هذا الموقع","search_loading":"جارٍ البحث…","search_none_text":"لا شيء يطابق «%q». جرّب كلمات أقل، أو كلمات أخرى.","search_none_title":"لا نتائج","search_results_few":"%n نتائج","search_results_many":"%n نتيجة","search_results_one":"نتيجة واحدة","search_results_other":"%n نتيجة","search_results_two":"نتيجتان","search_results_zero":"لا نتائج","search_retry":"حاول مجددًا","sections":"الأقسام","see_all":"عرض كل المقالات","sidenote_toggle":"اعرض الحاشية","site_name":"مصعب إبراهيم","skip":"انتقل إلى المحتوى","table":"جدول","table_of_contents":"المواضيع","talk_format_conference":"مؤتمر","talk_format_meetup":"لقاء تقني","talk_format_panel":"حلقة نقاش","talk_format_podcast":"بودكاست","talk_format_video":"فيديو","talk_language_ar":"بالعربية","talk_language_en":"بالإنجليزية","taxonomy_authors":"الكتّاب","taxonomy_categories":"التصنيفات","taxonomy_tags":"الوسوم","theme_to_dark":"التبديل إلى المظهر الداكن","theme_to_light":"التبديل إلى المظهر الفاتح","theme_to_system":"اتبع مظهر النظام","updated":"حُدّث","video":"فيديو على YouTube","warning":"تنبيه","written_by":"بقلم"}</script><script src="https://mosab.co.uk/arabesque/theme/theme.js?h=c206badfc06c65cc3585" type=module></script>
