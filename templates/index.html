@@ -4,12 +4,13 @@
     every page; or on the pattern, when it isn't sticky), the hero, then the
     latest pages of one section.
 
-    The theme's own (themes/arabesque/templates/index.html), but for two
+    The theme's own (themes/arabesque/templates/index.html), but for three
     changes: the page's own content is the hero's lede, under its title, in
     place of a section after it, so the lede can have links and highlights
-    (a page with no content still takes extra.hero.lede); and the hero's icon
+    (a page with no content still takes extra.hero.lede); the hero's icon
     links are partials/social-icons.html, in place of extra.hero.links, for
-    the brand marks the theme's sprite doesn't have. -#}
+    the brand marks the theme's sprite doesn't have; and a page with
+    extra.hide_from_home = true is left out of the latest pages. -#}
 
 {%- block title %}{{ config.title }}{% if section.title and section.title != config.title %} · {{ section.title }}{% endif %}{% endblock title -%}
 
@@ -67,7 +68,13 @@
 {%- set home = config.extra.home -%}
 {%- if home.section %}
 {%- set listed = get_section(path=home.section, lang=lang) %}
-{%- set pages = listed.pages[:home.count] %}
+{#- Filtered before it's cut to the count, so the next page takes a hidden
+    one's place. #}
+{%- set_global pages = [] %}
+{%- for p in listed.pages %}
+{%- if pages | length >= home.count %}{% break %}{% endif %}
+{%- if not p.extra.hide_from_home | default(value=false) %}{% set_global pages = [...pages, p] %}{% endif %}
+{%- endfor %}
 {%- if pages | length > 0 %}
 <section class="al-section" aria-labelledby="zt-latest">
   <div class="al-page">
